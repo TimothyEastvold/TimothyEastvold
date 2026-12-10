@@ -1,7 +1,7 @@
 ## Recently Building
 
 <!-- recent_repos starts -->
-- Personal Obsidian vault - daily notes and cheat sheets `private` — 2026-12-09
+- Personal Obsidian vault - daily notes and cheat sheets `private` — 2026-12-10
 - [cc](https://github.com/TimothyEastvold/cc): Claude Code deep link redirect for email briefings — 2026-12-03
 - Personal dotfiles managed with chezmoi `private` — 2026-10-29
 - [deeplinkme](https://github.com/TimothyEastvold/deeplinkme): Chrome extension + PowerShell handler for Claude Code deeplinks — 2026-10-08
@@ -11,11 +11,11 @@
 ## Recently Starred
 
 <!-- recent_stars starts -->
-- [microsoft/apm](https://github.com/microsoft/apm): Agent Package Manager
-- [microsoft/semantic-kernel](https://github.com/microsoft/semantic-kernel): Integrate cutting-edge LLM technology quickly and easily into your apps
-- [microsoft/terminal](https://github.com/microsoft/terminal): The new Windows Terminal and the original Windows console host, all in the same place!
-- [microsoft/PowerToys](https://github.com/microsoft/PowerToys): Microsoft PowerToys is a collection of utilities that supercharge productivity and customization on Windows
-- [microsoft/vscode](https://github.com/microsoft/vscode): Visual Studio Code
+- [donnemartin/system-design-primer](https://github.com/donnemartin/system-design-primer): Learn how to design large-scale systems. Prep for the system design interview.  Includes Anki flashcards.
+- [actions/runner-images](https://github.com/actions/runner-images): GitHub Actions runner images
+- [n8n-io/n8n](https://github.com/n8n-io/n8n): Fair-code workflow automation platform with native AI capabilities. Combine visual building with custom code, self-host or cloud, 400+ integrations.
+- [rancher/rancher](https://github.com/rancher/rancher): Complete container management platform
+- [anthropics/terraform-provider-anthropic](https://github.com/anthropics/terraform-provider-anthropic)
 <!-- recent_stars ends -->
 
 ## Notes & Learning
