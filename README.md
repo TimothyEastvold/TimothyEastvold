@@ -21,7 +21,7 @@
 ## Notes & Learning
 
 <!-- recent_notes starts -->
-*No recent notes*
+- **Task Hopper Triage Planning Workflow** `dev-workflows` — 2026-12-28
 <!-- recent_notes ends -->
 
 ---
